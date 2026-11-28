@@ -5,7 +5,8 @@ Une équipe d'agents Claude qui partage une mémoire (le dossier `suivi/`) :
 - **prof-droit** : cours, fiches, corrections, droit en profondeur
 - **prepa-concours** : planning, annales, entraînements chronométrés, oral
 - **business-mjpm-assurance** : trouver et lancer le business (MJPM, assurance ou autre)
-- **carriere** : CV, lettres, stages, alternance, entretiens
+- **carriere** : CV, LinkedIn, réseau, préparation d'entretiens
+- **candidatures** : trouve des offres, prépare CV et lettre ciblés, envoie après ton accord, suit et relance
 
 ## Commandes
 
@@ -16,6 +17,7 @@ Une équipe d'agents Claude qui partage une mémoire (le dossier `suivi/`) :
 | `/quiz contrat d'assurance 15` | Quiz noté, une question à la fois |
 | `/concours` | Point sur la préparation, ou un entraînement |
 | `/business` | Fait avancer le projet business |
+| `/candidatures` | Offres, dossiers, envois (après ton « oui, envoie »), relances |
 | `/bilan` | Bilan de la semaine, enregistré dans le journal |
 
 Tu peux aussi parler normalement : « explique-moi la curatelle renforcée »,
