@@ -12,6 +12,8 @@ Une équipe d'agents Claude qui partage une mémoire (le dossier `suivi/`) :
 
 | Commande | Ce qu'elle fait |
 |---|---|
+| `/lecon` | Leçon de droit du jour : le prochain thème du programme, ou une révision prévue |
+| `/lecon assurance-vie` | Leçon sur un thème ou une matière au choix |
 | `/semaine` | Planning de la semaine |
 | `/revision responsabilité civile` | Cours puis questions sur un thème |
 | `/quiz contrat d'assurance 15` | Quiz noté, une question à la fois |

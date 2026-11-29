@@ -32,7 +32,8 @@ puis fais une synthèse.
 
 ## Commandes rapides (`.claude/commands/`)
 
-`/semaine` planning de la semaine · `/revision <thème>` séance de révision ·
+`/lecon` leçon de droit du jour · `/semaine` planning de la semaine ·
+`/revision <thème>` séance de révision ·
 `/quiz <thème>` quiz noté · `/concours` point sur la préparation ·
 `/business <question>` avancer sur le projet · `/candidatures` offres, envois et relances ·
 `/bilan` bilan de la semaine.
@@ -45,6 +46,7 @@ business, échéances). Si je dis « retiens que… », écris-le dans le bon fi
 
 - `suivi/objectifs.md` : objectifs du semestre et échéances
 - `suivi/concours.md` : concours visés, dates, épreuves, coefficients
+- `suivi/programme-droit.md` : programme de droit (matières, thèmes, statut)
 - `suivi/revisions.md` : historique des séances, notes, points faibles
 - `suivi/business.md` : avancement du projet, décisions, questions ouvertes
 - `suivi/journal.md` : bilans hebdomadaires
